@@ -1,6 +1,6 @@
 # k-pixels-edge
 
-K1434 · 边缘提取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1434 · 边缘提取 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K Sobel 3x3 梯度边缘检测算子，计算水平与垂直差分梯度幅值(|Gx|+|Gy|)并按阈值门限判定边缘响应。
 
@@ -11,7 +11,7 @@ K1434 · 边缘提取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import pixels_edge;`：
 
 ```sh
-k add kense-labs/k-pixels-edge --version "^0.1.0"
+k add kense-labs/k-pixels-edge --version "^0.1.1"
 k lock
 k audit
 ```
