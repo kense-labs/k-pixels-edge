@@ -1,4 +1,4 @@
-namespace core;
+namespace pixels_edge_core;
 
 import std;
 

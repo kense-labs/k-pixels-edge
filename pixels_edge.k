@@ -1,7 +1,7 @@
 namespace pixels_edge;
 
 import std;
-import .internal.core;
+import .internal.pixels_edge_core;
 
 struct EdgeResult {
     ok:        bool = false,
@@ -24,7 +24,7 @@ fn detect_edges(patch: const i64[:], threshold: i64) -> EdgeResult {
     if threshold < 0 || threshold > 4096 {
         return EdgeResult { ok: false, rc: 2, .. };
     }
-    let mag = core::sobel_mag(patch);
+    let mag = pixels_edge_core::sobel_mag(patch);
     var edge = false;
     if mag >= threshold {
         edge = true;
