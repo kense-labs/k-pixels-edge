@@ -10,14 +10,14 @@ struct EdgeResult {
     is_edge:   bool = false,
 }
 
-fn edge_diagnostic(rc: i64) -> const u8[:] {
+inline fn edge_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_3x3_patch"; }
     if rc == 2 { return "negative_threshold"; }
     return "unknown_error";
 }
 
-fn detect_edges(patch: const i64[:], threshold: i64) -> EdgeResult {
+inline fn detect_edges(patch: const i64[:], threshold: i64) -> EdgeResult {
     if patch.len != 9 {
         return EdgeResult { ok: false, rc: 1, .. };
     }
